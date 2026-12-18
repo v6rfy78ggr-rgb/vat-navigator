@@ -1,0 +1,21 @@
+name: Publish VAT Navigator 2.3.2
+on:
+  push:
+    branches: [main]
+    paths: ['releases/v2.3.2/SHA256SUMS']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sha256sum -c SHA256SUMS
+        working-directory: releases/v2.3.2
+      - name: Publish verified files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2.3.2 releases/v2.3.2/* --target "$GITHUB_SHA" --title 'VAT Navigator 2.3.2' --notes 'German and Chinese offline VAT screening. Includes anonymized 11a scenarios, acquisition evidence and invoice correction checks. Open the HTML directly or extract the test ZIP. Use fictitious inputs only. Professional review required.'

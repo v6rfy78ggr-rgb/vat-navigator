@@ -1,4 +1,10 @@
-# VAT Navigator 2.1
+# VAT Navigator 2.3.2
+
+[离线单文件](https://github.com/v6rfy78ggr-rgb/vat-navigator/raw/refs/heads/main/releases/v2.3.2/VAT-Navigator-2.3.2.html) · [完整测试包](https://github.com/v6rfy78ggr-rgb/vat-navigator/raw/refs/heads/main/releases/v2.3.2/VAT-Navigator-2.3.2-Internal-Test.zip) · [SHA-256](releases/v2.3.2/SHA256SUMS)
+
+下载 HTML 后直接用浏览器打开。搜索 11a 对比原票更正和未来方案。中德双语，仅供初筛，请使用虚构数据。
+
+## 旧版 2.1
 
 [English](README.md) · [Deutsch](README.de.md) · [简体中文](README.zh-CN.md)
 

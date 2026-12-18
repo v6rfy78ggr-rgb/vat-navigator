@@ -1,4 +1,10 @@
-# VAT Navigator 2.1
+# VAT Navigator 2.3.2
+
+[Offline-Anwendung](https://github.com/v6rfy78ggr-rgb/vat-navigator/raw/refs/heads/main/releases/v2.3.2/VAT-Navigator-2.3.2.html) · [Testpaket](https://github.com/v6rfy78ggr-rgb/vat-navigator/raw/refs/heads/main/releases/v2.3.2/VAT-Navigator-2.3.2-Internal-Test.zip) · [SHA-256](releases/v2.3.2/SHA256SUMS)
+
+HTML speichern und direkt im Browser öffnen. Über 11a den Rechnungsfall und die Gestaltung vergleichen. Deutsch und Chinesisch. Nur fiktive Daten zur Vorprüfung verwenden.
+
+## Bisherige Version 2.1
 
 [English](README.md) · [Deutsch](README.de.md) · [简体中文](README.zh-CN.md)
 
